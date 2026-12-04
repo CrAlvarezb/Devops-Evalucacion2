@@ -9,6 +9,6 @@
     },
     "dependencies": {
         "express": "^4.19.0",
-        "mysql2": "^3.9.0"
+        "mysql2": "^3.26.0"
     }
 }
